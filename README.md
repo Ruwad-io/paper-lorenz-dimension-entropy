@@ -1,3 +1,5 @@
+> **This paper has moved** to https://github.com/Ruwad-io/papers/tree/main/lorenz-dimension-entropy. This repository is kept as a read-only archive.
+
 # Dimension and entropy in flow time for horseshoes of the Lorenz flow
 
 **Sameh Mohamed** — Ruwad, Paris, France — abonur@ruwad.io
